@@ -1,5 +1,3 @@
-## Install Notes
-
 These are more detailed install notes as I went through the guide and tried different things to get each feature working.
 
 ### BIOS
